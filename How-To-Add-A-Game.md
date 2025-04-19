@@ -20,8 +20,11 @@ modal title stylings
 ### 2) Payload Setup
 * Add the game to the payload-manager.tsx file based on the following criteria:
 > Add the <game_code> the switch case with the payload being assigned to the result of your new payload handler function.
+
 > To create the payload handler for the game, the following are required:
+
 > > game_code - This refers to the new game code being added, Eg. "_jp_"
+
 > > qrPayload - This refers to the data being transferred via QR Codes.
 > > qrBuffer - This refers to the maximum length of characters per QR Code.
 
