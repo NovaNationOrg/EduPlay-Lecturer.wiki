@@ -3,9 +3,9 @@
 
 ### 1) Initial Game Creation:
 * Add to the game-mapping.tsx file's enum, "GameMapping" with its game code in the following format:
-> This adds the new game to the game library.
 > Game Code followed by Game Description, then game type and time in minutes for the average length of a game.
 > `"_<game_code>_" = "game_description|<game_type>|<duration(mins)>"`.
+> This adds the new game to the game library.
 
 ### 2) Payload Setup
 * Add the game to the payload-manager.tsx file based on the following criteria:
