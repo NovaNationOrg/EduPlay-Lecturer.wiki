@@ -7,9 +7,12 @@
 
 > `"_<game_code>_" = "<game_name>|<game_description>|<game_type>|<duration(mins)>"`.
 
-> This adds the new game to the game library.
+> This adds the new game to the game library, as shown in Figure 1.
 
 ![image](https://github.com/user-attachments/assets/f5f0c566-71e6-4520-b7ea-edb7f83f60ba)
+* Figure 1
+***
+
 
 ![image](https://github.com/user-attachments/assets/c2395374-1769-46a5-920d-abdeeeae3cde)
 
