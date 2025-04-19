@@ -109,3 +109,7 @@ export default function Hangman() {
 # Note:
 ## Under NO circumstances use localStorage.clear()
 - Many components utilize localStorage for data persistence. Therefore, this will break many mechanisms.
+- When upgrading the database tables, follow the given tutorials:
+    > [Database Versioning](https://dexie.org/docs/Tutorial/Design#database-versioning)
+    > [Database Upgrading](https://dexie.org/docs/Version/Version.upgrade())
+    > [Dexie Version](https://dexie.org/docs/Dexie/Dexie.version())
