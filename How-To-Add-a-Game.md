@@ -10,15 +10,22 @@
 > This adds the new game to the game library, as shown in Figure 1.
 
 ![image](https://github.com/user-attachments/assets/f5f0c566-71e6-4520-b7ea-edb7f83f60ba)
-* Figure 1
-> To edit the styling to match that as shown in Figure 2, add to the following areas in the library.css file
-Base Stylings: Use the following as an example of how you would add to the stylings for the Base Button
+> Figure 1: Showing a new game added to the library when properly set up
 
--
-- The use of the slashes "\" are for the character escapes. **
+* To edit the styling to match that as shown in Figure 2, add to the following areas in the library.css file
+> Base Stylings
 
-`."\_\<game_code>\_\"-button`
-{
+> Hover Stylings
+
+> Segment Stylings
+
+> Modal Button Stylings
+
+> Modal Title Stylings
+
+- Use the following as an example of how you would add to the stylings for the Base Button
+
+`._<game_code>_-button`
 
     background: linear-gradient(135deg, rgba(30, 58, 138, 0.2), rgba(147, 51, 234, 0.4));
 
@@ -28,13 +35,13 @@ Base Stylings: Use the following as an example of how you would add to the styli
 
     background-repeat: no-repeat;
 
-}
 
 ***
 
+- With all stylings set, the design can match Figure 2.
 
 ![image](https://github.com/user-attachments/assets/c2395374-1769-46a5-920d-abdeeeae3cde)
-
+> Figure 2: Showing the completed stylings for the initial game creation
 
 base stylings // card
 hover stylings
