@@ -106,7 +106,7 @@ export default function Hangman() {
 ~~~
 
 - Add your database tables to the db.ts file
-    > ** Please ensure that you follow the Dexie.js documents listed below **
+    > **PLEASE ENSURE THAT YOU FOLLOW THE DEXIE DOCUMENTS LISTED BELOW**
 
 
 # Notice:
