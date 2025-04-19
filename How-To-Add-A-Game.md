@@ -11,6 +11,11 @@
 
 ![image](https://github.com/user-attachments/assets/f5f0c566-71e6-4520-b7ea-edb7f83f60ba)
 
+base stylings // card
+hover stylings
+segment stylings
+modal button stylings
+modal title stylings
 
 ### 2) Payload Setup
 * Add the game to the payload-manager.tsx file based on the following criteria:
