@@ -39,3 +39,5 @@ Further, the game code is added to the switch in the reader.onload in the same f
 Components for the new game are to be added in a separate folder within the components folder.
 
 The relevant game would also be added to the games folder where it will return the game design as a JSX Element.
+
+A new interface must be added to the database folder
