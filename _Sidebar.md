@@ -1,6 +1,6 @@
 
 <ul>
-  <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki">Home
+  <li><a href = "https://github.com/NovaNationOrg/EduPlay-Lecturer/wiki">Home
   <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Project-Overview">Project Overview
   <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Project-Team-Description"> Project Team Description
   <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Website-Goals"> Website Goals
