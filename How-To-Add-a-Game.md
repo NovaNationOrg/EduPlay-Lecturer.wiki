@@ -93,7 +93,7 @@ export interface HMCategoryListIntf {
 
     > Customize the Header element's CSS to attain your desired design.
 
-    > Make certain that the Header wraps around the game component as seen in the below snippet:
+    > Make certain that the Header wraps around the game pages, as seen in the snippet below:
 
 ~~~
 export default function Hangman() {
