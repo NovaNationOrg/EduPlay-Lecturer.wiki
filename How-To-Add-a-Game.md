@@ -25,7 +25,8 @@
 
 - Use the following as an example of how you would add to the stylings for the Base Button
 
-`._<game_code>_-button`
+~~~
+._<game_code>_-button {
 
     background: linear-gradient(135deg, rgba(30, 58, 138, 0.2), rgba(147, 51, 234, 0.4));
 
@@ -34,14 +35,16 @@
     box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
 
     background-repeat: no-repeat;
-
-
-***
+}
+~~~
 
 - With all stylings set, the design can match Figure 2.
 
 ![image](https://github.com/user-attachments/assets/c2395374-1769-46a5-920d-abdeeeae3cde)
 > _Figure 2: Showing the completed stylings for the initial game creation_
+
+
+***
 
 
 ### 2) Payload Setup
@@ -50,19 +53,46 @@
 
     > To create the payload handler for the game, the following are required:
 
-        > game_code - This refers to the new game code being added, Eg. "_jp_"
+    - game_code - This refers to the new game code being added, Eg. "_jp_"
 
-        > qrPayload - This refers to the data being transferred via QR Codes.
+    - qrPayload - This refers to the data being transferred via QR Codes.
 
-        > qrBuffer - This refers to the maximum length of characters per QR Code.
+    - qrBuffer - This refers to the maximum length of characters per QR Code.
 
+***
 
 ### 3) CSV File Import
-In the csv-import-funct.tsx file, the gameOptions for the new game code and name are added.
-Further, the game code is added to the switch in the reader.onload in the same file to process the given game file.
+* Add a new game tag via the gameOptions const in the csv-import-funct.tsx
+    > The format should be as follows: ``` {id: "_jp_", name: "Jeopardy"}```
 
-Components for the new game are to be added in a separate folder within the components folder.
+    > Create your process Game File function
 
-The relevant game would also be added to the games folder where it will return the game design as a JSX Element.
+    > Add to the created process game file function to the switch case in the processFile const
 
-A new interface must be added to the database folder
+***
+
+### 4) Final Setup
+* Add a new interface folder in the database folder labelled your game name.
+    > Components for the new game are to be added in a separate folder within the components folder.
+    > The relevant game would also be added to the games folder where it will return the game design as a JSX Element.
+    > This will be used to create and setup your database tables, as seen in the code snippet below:
+
+~~~
+export interface HMCategoryListIntf {
+
+    id:number
+
+    category:string
+
+    game_id:string
+
+    category_number:number
+
+}
+~~~
+
+
+
+# Note:
+## Under NO circumstances use localStorage.clear()
+- Many components utilize localStorage for data persistence. Therefore, this will break many mechanisms.
