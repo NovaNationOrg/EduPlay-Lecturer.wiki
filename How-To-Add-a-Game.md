@@ -49,7 +49,7 @@
 
     > To create the payload handler for the game, the following are required:
 
-    - game_code - This refers to the new game code being added, Eg. "_jp_"
+    - game_code - This refers to the new game code being added, Eg. `"_jp_"`
 
     - qrPayload - This refers to the data being transferred via QR Codes.
 
