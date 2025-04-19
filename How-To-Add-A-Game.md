@@ -1,11 +1,12 @@
-# Steps:
+# Lecturer Dashboard
+## Steps:
 
-## 1) Initial Game Creation:
+### 1) Initial Game Creation:
 * Add to the game-mapping.tsx file's enum, "GameMapping" with its game code in the following format:
 > Game Code followed by Game Description, then game type and time in minutes for the average length of a game.
-> "_<game_code>_" = "game_description|<game_type>|<duration(mins)>"
+> "__<game_code>__" = "game_description|<game_type>|<duration(mins)>"
 
-## 2) Payload Setup
+### 2) Payload Setup
 * Add the game to the payload-manager.tsx file based on the following criteria:
 > Add the <game_code> the switch case with the payload being assigned to the result of your new payload handler function.
 > To create the payload handler for the game, the following are required:
@@ -13,7 +14,7 @@
 > > qrPayload - This refers to the data being transferred via QR Codes.
 > > qrBuffer - This refers to the maximum length of characters per QR Code.
 
-## 3) CSV File Import
+### 3) CSV File Import
 In the csv-import-funct.tsx file, the gameOptions for the new game code and name are added.
 Further, the game code is added to the switch in the reader.onload in the same file to process the given game file.
 
