@@ -26,6 +26,7 @@ modal title stylings
 > > game_code - This refers to the new game code being added, Eg. "_jp_"
 
 > > qrPayload - This refers to the data being transferred via QR Codes.
+
 > > qrBuffer - This refers to the maximum length of characters per QR Code.
 
 ### 3) CSV File Import
