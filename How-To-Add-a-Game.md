@@ -59,7 +59,7 @@
 
 ### 3) CSV File Import
 * Add a new game tag via the gameOptions const in the csv-import-funct.tsx
-    > The format should be as follows: ``` {id: "_jp_", name: "Jeopardy"}```
+    > The format should be as follows: ```{id: "_jp_", name: "Jeopardy"}```
 
     > Create your process Game File function
 
