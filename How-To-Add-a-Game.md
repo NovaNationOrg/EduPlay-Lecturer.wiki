@@ -14,12 +14,19 @@
 
 * To edit the styling to match that as shown in Figure 2, add to the following areas in the library.css file
 > Base Stylings: Use the following as an example of how you would add to the stylings for the Base Button
+
 `.\_\<gamecode\>\_-button {
+
     background: linear-gradient(135deg, rgba(30, 58, 138, 0.2), rgba(147, 51, 234, 0.4));
+
     font-family: "Fontdiner Swanky";
+
     box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
+
     background-repeat: no-repeat;
+
 }`
+
 ***
 
 
