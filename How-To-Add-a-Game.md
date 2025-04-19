@@ -105,11 +105,17 @@ export default function Hangman() {
 }
 ~~~
 
+- Add your database tables to the db.ts file
+    > ** Please ensure that you follow the Dexie.js documents listed below **
 
-# Note:
+
+# Notice:
 ## Under NO circumstances use localStorage.clear()
 - Many components utilize localStorage for data persistence. Therefore, this will break many mechanisms.
 - When upgrading the database tables, follow the given tutorials:
     > [Database Versioning](https://dexie.org/docs/Tutorial/Design#database-versioning)
+
     > [Database Upgrading](https://dexie.org/docs/Version/Version.upgrade())
+
     > [Dexie Version](https://dexie.org/docs/Dexie/Dexie.version())
+
