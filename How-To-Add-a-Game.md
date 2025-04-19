@@ -91,9 +91,9 @@ export interface HMCategoryListIntf {
 - The relevant game would also be added to the games folder where it will return the game design as a JSX Element.
     > This must be wrapped in the <motion.div> element to maintain animations.
 
-    > Make certain that the Header wraps around the game component as seen in the below snippet:
-
     > Customize the Header element's CSS to attain your desired design.
+
+    > Make certain that the Header wraps around the game component as seen in the below snippet:
 
 ~~~
 export default function Hangman() {
