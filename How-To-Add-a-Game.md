@@ -27,13 +27,9 @@
 
 ~~~
 ._<game_code>_-button {
-
     background: linear-gradient(135deg, rgba(30, 58, 138, 0.2), rgba(147, 51, 234, 0.4));
-
     font-family: "Fontdiner Swanky";
-
     box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset;
-
     background-repeat: no-repeat;
 }
 ~~~
@@ -72,25 +68,42 @@
 ***
 
 ### 4) Final Setup
-* Add a new interface folder in the database folder labelled your game name.
-    > Components for the new game are to be added in a separate folder within the components folder.
-    > The relevant game would also be added to the games folder where it will return the game design as a JSX Element.
-    > This will be used to create and setup your database tables, as seen in the code snippet below:
+* Add a new interface folder in the database folder labelled with your game name.
+    > Components for the new game are to be added in a separate folder called your game name within the components folder.
+
+    > Add a new route for your game in the game-routes.tsx in the following format:
+
+` <Route key = "<game_name>" path="<game_name>" element={< <game_name> />}/>`
+
+- Create and setup your database tables
+
+    > The snippet below shows how your tables would be set up    
 
 ~~~
 export interface HMCategoryListIntf {
-
     id:number
-
     category:string
-
     game_id:string
-
     category_number:number
-
 }
 ~~~
 
+- The relevant game would also be added to the games folder where it will return the game design as a JSX Element.
+    > This must be wrapped in the <motion.div> element to maintain animations, as seen below:
+
+~~~
+export default function Hangman() {
+  
+    return(<motion.div
+        initial = {{opacity:0}}
+        animate = {{opacity:1}}
+        exit = {{opacity:0}}>
+
+        <Header headerText = "Hangman" gameClass = "hangman"/>
+            <HMCategoryLists/>
+        </motion.div>)
+}
+~~~
 
 
 # Note:
