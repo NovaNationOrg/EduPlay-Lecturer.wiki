@@ -11,6 +11,9 @@
 
 ![image](https://github.com/user-attachments/assets/f5f0c566-71e6-4520-b7ea-edb7f83f60ba)
 
+![image](https://github.com/user-attachments/assets/c2395374-1769-46a5-920d-abdeeeae3cde)
+
+
 base stylings // card
 hover stylings
 segment stylings
