@@ -1,0 +1,1 @@
+When a new game is to be created, it is added to the gameMapping enum with its game code followed by the game description, then game type and time in minutes for the average length of a game.
